@@ -2,6 +2,7 @@
 
 #include <drogon/HttpController.h>
 #include <drogon/HttpRequest.h>
+#include <drogon/HttpResponse.h>
 #include <functional>
 
 using namespace drogon;
@@ -22,7 +23,7 @@ class NodeController : public drogon::HttpController<NodeController>
 
             void registerNode(
                     const HttpRequestPtr &req,
-                    std::function<void(const HttpRequestPtr &)> &&callback 
+                    std::function<void(const HttpResponsePtr &)> &&callback 
                     );
 
 };
