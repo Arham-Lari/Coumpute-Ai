@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/arham/Compute-AI/backened/controllers/HealthController.cpp" "CMakeFiles/educompute.dir/controllers/HealthController.cpp.o" "gcc" "CMakeFiles/educompute.dir/controllers/HealthController.cpp.o.d"
+  "/home/arham/Compute-AI/backened/controllers/NodeController.cpp" "CMakeFiles/educompute.dir/controllers/NodeController.cpp.o" "gcc" "CMakeFiles/educompute.dir/controllers/NodeController.cpp.o.d"
   "/home/arham/Compute-AI/backened/main.cpp" "CMakeFiles/educompute.dir/main.cpp.o" "gcc" "CMakeFiles/educompute.dir/main.cpp.o.d"
   "" "educompute" "gcc" "CMakeFiles/educompute.dir/link.d"
   )

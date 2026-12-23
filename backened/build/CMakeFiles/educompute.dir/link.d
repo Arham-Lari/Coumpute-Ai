@@ -4,6 +4,7 @@ educompute: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
   CMakeFiles/educompute.dir/main.cpp.o \
   CMakeFiles/educompute.dir/controllers/HealthController.cpp.o \
+  CMakeFiles/educompute.dir/controllers/NodeController.cpp.o \
   /usr/local/lib/libdrogon.a \
   /usr/local/lib/libtrantor.a \
   /usr/lib/libcares.so \
@@ -72,6 +73,8 @@ educompute: \
 CMakeFiles/educompute.dir/main.cpp.o:
 
 CMakeFiles/educompute.dir/controllers/HealthController.cpp.o:
+
+CMakeFiles/educompute.dir/controllers/NodeController.cpp.o:
 
 /usr/local/lib/libdrogon.a:
 

@@ -161,6 +161,30 @@ controllers/HealthController.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/controllers/HealthController.cpp.s
 .PHONY : controllers/HealthController.cpp.s
 
+controllers/NodeController.o: controllers/NodeController.cpp.o
+.PHONY : controllers/NodeController.o
+
+# target to build an object file
+controllers/NodeController.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/controllers/NodeController.cpp.o
+.PHONY : controllers/NodeController.cpp.o
+
+controllers/NodeController.i: controllers/NodeController.cpp.i
+.PHONY : controllers/NodeController.i
+
+# target to preprocess a source file
+controllers/NodeController.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/controllers/NodeController.cpp.i
+.PHONY : controllers/NodeController.cpp.i
+
+controllers/NodeController.s: controllers/NodeController.cpp.s
+.PHONY : controllers/NodeController.s
+
+# target to generate assembly for a file
+controllers/NodeController.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/controllers/NodeController.cpp.s
+.PHONY : controllers/NodeController.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -197,6 +221,9 @@ help:
 	@echo "... controllers/HealthController.o"
 	@echo "... controllers/HealthController.i"
 	@echo "... controllers/HealthController.s"
+	@echo "... controllers/NodeController.o"
+	@echo "... controllers/NodeController.i"
+	@echo "... controllers/NodeController.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

@@ -85,12 +85,12 @@ clean: CMakeFiles/educompute.dir/clean
 CMakeFiles/educompute.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arham/Compute-AI/backened/build/CMakeFiles --progress-num=1,2,3 "Built target educompute"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arham/Compute-AI/backened/build/CMakeFiles --progress-num=1,2,3,4 "Built target educompute"
 .PHONY : CMakeFiles/educompute.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/educompute.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/arham/Compute-AI/backened/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/arham/Compute-AI/backened/build/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/educompute.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/arham/Compute-AI/backened/build/CMakeFiles 0
 .PHONY : CMakeFiles/educompute.dir/rule
@@ -102,7 +102,7 @@ educompute: CMakeFiles/educompute.dir/rule
 # codegen rule for target.
 CMakeFiles/educompute.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arham/Compute-AI/backened/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target educompute"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/arham/Compute-AI/backened/build/CMakeFiles --progress-num=1,2,3,4 "Finished codegen for target educompute"
 .PHONY : CMakeFiles/educompute.dir/codegen
 
 # clean rule for target.

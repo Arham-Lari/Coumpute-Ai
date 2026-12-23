@@ -12,6 +12,7 @@ find_package(Drogon CONFIG REQUIRED)
 add_executable(educompute
     main.cpp
     controllers/HealthController.cpp
+    controllers/NodeController.cpp
 )
 
 target_link_libraries(educompute

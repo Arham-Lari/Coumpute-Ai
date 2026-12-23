@@ -2,6 +2,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/educompute.dir/link.d"
   "CMakeFiles/educompute.dir/controllers/HealthController.cpp.o"
   "CMakeFiles/educompute.dir/controllers/HealthController.cpp.o.d"
+  "CMakeFiles/educompute.dir/controllers/NodeController.cpp.o"
+  "CMakeFiles/educompute.dir/controllers/NodeController.cpp.o.d"
   "CMakeFiles/educompute.dir/main.cpp.o"
   "CMakeFiles/educompute.dir/main.cpp.o.d"
   "educompute"
