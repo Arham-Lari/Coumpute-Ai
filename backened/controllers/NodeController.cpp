@@ -1,6 +1,6 @@
-
+#include "../models/Node.h"
 #include "NodeController.h"
-
+#include "../services/NodeService.h"
 #include <drogon/HttpResponse.h>
 #include <json/value.h>
 #include <string>
@@ -27,20 +27,23 @@ void NodeController::registerNode(
         return;
     }
 
+    Node node;
+
     // Extract node information
-    std::string hostname = (*json)["hostname"].asString();
-    std::string os = (*json)["os"].asString();
+    node.hostname = (*json)["hostname"].asString();
+    node.operatingSystem = (*json)["os"].asString();
 
-    int cpuCores = (*json)["cpu_cores"].asInt();
-    int ramMb = (*json)["ram_mb"].asInt();
+    node.cpuCores = (*json)["cpu_cores"].asInt();
+    node.ramMb = (*json)["ram_mb"].asInt64();
 
-    // Validate node information
-    if (hostname.empty() || os.empty() ||
-        cpuCores <= 0 || ramMb <= 0)
+    NodeService service;
+    std::string errorMessage;
+
+    if (!service.registerNode(node, errorMessage))
     {
         Json::Value error;
         error["success"] = false;
-        error["message"] = "Invalid node information";
+        error["message"] = errorMessage;
 
         auto response = HttpResponse::newHttpJsonResponse(error);
         response->setStatusCode(k400BadRequest);
@@ -48,16 +51,15 @@ void NodeController::registerNode(
         callback(response);
         return;
     }
-
     // Create successful response
     Json::Value result;
 
     result["success"] = true;
     result["message"] = "Node registered successfully";
-    result["node"]["hostname"] = hostname;
-    result["node"]["os"] = os;
-    result["node"]["cpu_cores"] = cpuCores;
-    result["node"]["ram_mb"] = ramMb;
+    result["node"]["hostname"] = node.hostname;
+    result["node"]["os"] = node.operatingSystem;
+    result["node"]["cpu_cores"] = node.cpuCores;
+    result["node"]["ram_mb"] = node.ramMb;
 
     auto response = HttpResponse::newHttpJsonResponse(result);
 
