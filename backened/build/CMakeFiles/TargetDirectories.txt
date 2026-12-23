@@ -1,0 +1,3 @@
+/home/arham/Compute-AI/backened/build/CMakeFiles/educompute.dir
+/home/arham/Compute-AI/backened/build/CMakeFiles/edit_cache.dir
+/home/arham/Compute-AI/backened/build/CMakeFiles/rebuild_cache.dir

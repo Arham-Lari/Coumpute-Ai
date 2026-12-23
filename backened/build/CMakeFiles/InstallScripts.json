@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/arham/Compute-AI/backened/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
