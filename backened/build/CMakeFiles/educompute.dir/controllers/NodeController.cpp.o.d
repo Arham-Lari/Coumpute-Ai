@@ -1,49 +1,29 @@
 CMakeFiles/educompute.dir/controllers/NodeController.cpp.o: \
  /home/arham/Compute-AI/backened/controllers/NodeController.cpp \
  /usr/include/stdc-predef.h \
- /home/arham/Compute-AI/backened/controllers/NodeController.h \
- /usr/local/include/drogon/HttpController.h \
- /usr/local/include/drogon/DrObject.h /usr/local/include/drogon/exports.h \
- /usr/local/include/drogon/DrClassMap.h \
- /usr/local/include/trantor/utils/Logger.h \
- /usr/local/include/trantor/utils/NonCopyable.h \
- /usr/local/include/trantor/exports.h \
- /usr/local/include/trantor/utils/Date.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
- /usr/include/stdint.h /usr/include/bits/libc-header-start.h \
+ /home/arham/Compute-AI/backened/controllers/../models/Node.h \
+ /usr/include/c++/16/string /usr/include/c++/16/bits/requires_hosted.h \
+ /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h \
+ /usr/include/c++/16/x86_64-pc-linux-gnu/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
  /usr/include/bits/wordsize.h /usr/include/bits/timesize.h \
  /usr/include/sys/cdefs.h /usr/include/bits/long-double.h \
  /usr/include/gnu/stubs.h /usr/include/gnu/stubs-64.h \
- /usr/include/bits/types.h /usr/include/bits/typesizes.h \
- /usr/include/bits/time64.h /usr/include/bits/wchar.h \
- /usr/include/bits/stdint-intn.h /usr/include/bits/stdint-uintn.h \
- /usr/include/bits/stdint-least.h /usr/include/time.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
- /usr/include/bits/time.h /usr/include/bits/timex.h \
- /usr/include/bits/types/struct_timeval.h \
- /usr/include/bits/types/clock_t.h /usr/include/bits/types/time_t.h \
- /usr/include/bits/types/struct_tm.h \
- /usr/include/bits/types/struct_timespec.h /usr/include/bits/endian.h \
- /usr/include/bits/endianness.h /usr/include/bits/types/clockid_t.h \
- /usr/include/bits/types/timer_t.h \
- /usr/include/bits/types/struct_itimerspec.h \
- /usr/include/bits/types/locale_t.h /usr/include/bits/types/__locale_t.h \
- /usr/include/c++/16/string /usr/include/c++/16/bits/requires_hosted.h \
- /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h \
- /usr/include/c++/16/x86_64-pc-linux-gnu/bits/os_defines.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/cpu_defines.h \
  /usr/include/c++/16/pstl/pstl_config.h \
  /usr/include/c++/16/bits/stringfwd.h \
  /usr/include/c++/16/bits/memoryfwd.h /usr/include/c++/16/bits/version.h \
  /usr/include/c++/16/bits/char_traits.h \
  /usr/include/c++/16/bits/postypes.h /usr/include/c++/16/cwchar \
- /usr/include/wchar.h /usr/include/bits/floatn.h \
- /usr/include/bits/floatn-common.h \
+ /usr/include/wchar.h /usr/include/bits/libc-header-start.h \
+ /usr/include/bits/floatn.h /usr/include/bits/floatn-common.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
- /usr/include/bits/types/wint_t.h /usr/include/bits/types/mbstate_t.h \
+ /usr/include/bits/wchar.h /usr/include/bits/types/wint_t.h \
+ /usr/include/bits/types/mbstate_t.h \
  /usr/include/bits/types/__mbstate_t.h /usr/include/bits/types/__FILE.h \
- /usr/include/bits/types/FILE.h /usr/include/c++/16/type_traits \
+ /usr/include/bits/types/FILE.h /usr/include/bits/types/locale_t.h \
+ /usr/include/bits/types/__locale_t.h /usr/include/c++/16/type_traits \
  /usr/include/c++/16/compare /usr/include/c++/16/concepts \
  /usr/include/c++/16/bits/stl_construct.h /usr/include/c++/16/new \
  /usr/include/c++/16/bits/exception.h \
@@ -67,7 +47,9 @@ CMakeFiles/educompute.dir/controllers/NodeController.cpp.o: \
  /usr/include/c++/16/clocale /usr/include/locale.h \
  /usr/include/bits/locale.h /usr/include/c++/16/iosfwd \
  /usr/include/c++/16/cctype /usr/include/ctype.h \
- /usr/include/c++/16/bits/ostream_insert.h \
+ /usr/include/bits/types.h /usr/include/bits/typesizes.h \
+ /usr/include/bits/time64.h /usr/include/bits/endian.h \
+ /usr/include/bits/endianness.h /usr/include/c++/16/bits/ostream_insert.h \
  /usr/include/c++/16/bits/cxxabi_forced.h \
  /usr/include/c++/16/bits/stl_iterator.h \
  /usr/include/c++/16/ext/type_traits.h \
@@ -93,11 +75,15 @@ CMakeFiles/educompute.dir/controllers/NodeController.cpp.o: \
  /usr/include/c++/16/ext/string_conversions.h /usr/include/c++/16/cstdlib \
  /usr/include/stdlib.h /usr/include/bits/waitflags.h \
  /usr/include/bits/waitstatus.h /usr/include/sys/types.h \
- /usr/include/endian.h /usr/include/bits/byteswap.h \
- /usr/include/bits/uintn-identity.h /usr/include/sys/select.h \
- /usr/include/bits/select.h /usr/include/bits/types/sigset_t.h \
- /usr/include/bits/types/__sigset_t.h /usr/include/bits/pthreadtypes.h \
- /usr/include/bits/thread-shared-types.h \
+ /usr/include/bits/types/clock_t.h /usr/include/bits/types/clockid_t.h \
+ /usr/include/bits/types/time_t.h /usr/include/bits/types/timer_t.h \
+ /usr/include/bits/stdint-intn.h /usr/include/endian.h \
+ /usr/include/bits/byteswap.h /usr/include/bits/uintn-identity.h \
+ /usr/include/sys/select.h /usr/include/bits/select.h \
+ /usr/include/bits/types/sigset_t.h /usr/include/bits/types/__sigset_t.h \
+ /usr/include/bits/types/struct_timeval.h \
+ /usr/include/bits/types/struct_timespec.h \
+ /usr/include/bits/pthreadtypes.h /usr/include/bits/thread-shared-types.h \
  /usr/include/bits/pthreadtypes-arch.h \
  /usr/include/bits/atomic_wide_counter.h /usr/include/bits/struct_mutex.h \
  /usr/include/bits/struct_rwlock.h /usr/include/alloca.h \
@@ -116,6 +102,21 @@ CMakeFiles/educompute.dir/controllers/NodeController.cpp.o: \
  /usr/include/c++/16/bits/uses_allocator.h \
  /usr/include/c++/16/bits/uses_allocator_args.h /usr/include/c++/16/tuple \
  /usr/include/c++/16/bits/invoke.h /usr/include/c++/16/bits/ranges_util.h \
+ /usr/include/c++/16/cstdint \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
+ /usr/include/stdint.h /usr/include/bits/stdint-uintn.h \
+ /usr/include/bits/stdint-least.h \
+ /home/arham/Compute-AI/backened/controllers/NodeController.h \
+ /usr/local/include/drogon/HttpController.h \
+ /usr/local/include/drogon/DrObject.h /usr/local/include/drogon/exports.h \
+ /usr/local/include/drogon/DrClassMap.h \
+ /usr/local/include/trantor/utils/Logger.h \
+ /usr/local/include/trantor/utils/NonCopyable.h \
+ /usr/local/include/trantor/exports.h \
+ /usr/local/include/trantor/utils/Date.h /usr/include/time.h \
+ /usr/include/bits/time.h /usr/include/bits/timex.h \
+ /usr/include/bits/types/struct_tm.h \
+ /usr/include/bits/types/struct_itimerspec.h \
  /usr/local/include/trantor/utils/LogStream.h /usr/include/assert.h \
  /usr/include/string.h /usr/include/strings.h /usr/include/c++/16/cstring \
  /usr/include/c++/16/functional /usr/include/c++/16/bits/refwrap.h \
@@ -188,8 +189,7 @@ CMakeFiles/educompute.dir/controllers/NodeController.cpp.o: \
  /usr/include/c++/16/pstl/glue_memory_defs.h \
  /usr/include/c++/16/pstl/execution_defs.h /usr/include/c++/16/mutex \
  /usr/include/c++/16/bits/chrono.h /usr/include/c++/16/ratio \
- /usr/include/c++/16/cstdint /usr/include/c++/16/ctime \
- /usr/include/c++/16/bits/parse_numbers.h \
+ /usr/include/c++/16/ctime /usr/include/c++/16/bits/parse_numbers.h \
  /usr/include/c++/16/bits/std_mutex.h \
  /usr/include/c++/16/bits/unique_lock.h /usr/include/c++/16/thread \
  /usr/include/c++/16/stop_token /usr/include/c++/16/atomic \
@@ -296,4 +296,6 @@ CMakeFiles/educompute.dir/controllers/NodeController.cpp.o: \
  /usr/local/include/drogon/nosql/RedisResult.h \
  /usr/local/include/drogon/nosql/RedisException.h \
  /usr/local/include/drogon/nosql/RedisSubscriber.h \
- /usr/local/include/trantor/net/Resolver.h /usr/include/json/value.h
+ /usr/local/include/trantor/net/Resolver.h \
+ /home/arham/Compute-AI/backened/controllers/../services/NodeService.h \
+ /usr/include/json/value.h

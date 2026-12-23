@@ -6,6 +6,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/educompute.dir/controllers/NodeController.cpp.o.d"
   "CMakeFiles/educompute.dir/main.cpp.o"
   "CMakeFiles/educompute.dir/main.cpp.o.d"
+  "CMakeFiles/educompute.dir/services/NodeService.cpp.o"
+  "CMakeFiles/educompute.dir/services/NodeService.cpp.o.d"
   "educompute"
   "educompute.pdb"
 )

@@ -26,6 +26,11 @@ BROTLIENC_LIBRARY:FILEPATH=/usr/lib/libbrotlienc.so
 //Path to a file.
 BROTLI_INCLUDE_DIR:PATH=/usr/include
 
+//The default library type that is used when linking against 'bson::bson'
+// (either SHARED or STATIC, requires that the package was built
+// with the appropriate library type)
+BSON_DEFAULT_IMPORTED_LIBRARY_TYPE:STRING=STATIC
+
 //Path to a file.
 C-ARES_INCLUDE_DIRS:PATH=/usr/include
 
@@ -132,6 +137,12 @@ CMAKE_OBJCOPY:FILEPATH=/usr/bin/objcopy
 
 //Path to a program.
 CMAKE_OBJDUMP:FILEPATH=/usr/bin/objdump
+
+//Semicolon-separated list of installation prefixes searched by
+// find_package(), find_program(), find_library(), find_file(),
+// and find_path(). Empty by default; intended to be set by the
+// project or the user.
+CMAKE_PREFIX_PATH:UNINITIALIZED=/usr/local
 
 //Value Computed by CMake
 CMAKE_PROJECT_COMPAT_VERSION:STATIC=
@@ -255,6 +266,11 @@ JSONCPP_LIBRARIES:FILEPATH=/usr/lib/libjsoncpp.so
 //Path to a file.
 MARIADB_INCLUDE_DIRS:PATH=/usr/include/mysql
 
+//The default library type that is used when linking against 'mongoc::mongoc'
+// (either SHARED or STATIC, requires that the package was built
+// with the appropriate library type)
+MONGOC_DEFAULT_IMPORTED_LIBRARY_TYPE:STRING=STATIC
+
 //Path to a file.
 MYSQL_INCLUDE_DIRS:PATH=/usr/include/mysql
 
@@ -294,6 +310,12 @@ PostgreSQL_LIBRARY_RELEASE:FILEPATH=/usr/lib/libpq.so
 // /usr/local/include/PostgreSQL/8.4 or C:/Program Files/PostgreSQL/8.4/include
 PostgreSQL_TYPE_INCLUDE_DIR:PATH=PostgreSQL_TYPE_INCLUDE_DIR-NOTFOUND
 
+//Header include-directory for Cyrus libsasl2
+SASL2_INCLUDE_DIR:PATH=/usr/include
+
+//Library file for Cyrus libsasl2
+SASL2_LIBRARY:FILEPATH=/usr/lib/libsasl2.so
+
 //Path to a file.
 SQLITE3_INCLUDE_DIRS:PATH=/usr/include
 
@@ -327,8 +349,20 @@ ZSTD_INCLUDE_DIR:PATH=/usr/include
 //Path to a library.
 ZSTD_LIBRARY:FILEPATH=/usr/lib/libzstd.so
 
+//The directory containing a CMake configuration file for bson.
+bson_DIR:PATH=/usr/local/lib/cmake/bson-2.5.8
+
+//The directory containing a CMake configuration file for bsoncxx.
+bsoncxx_DIR:PATH=/usr/local/lib/cmake/bsoncxx-4.6.2
+
 //The directory containing a CMake configuration file for jsoncpp.
 jsoncpp_DIR:PATH=jsoncpp_DIR-NOTFOUND
+
+//The directory containing a CMake configuration file for mongoc.
+mongoc_DIR:PATH=/usr/local/lib/cmake/mongoc-2.5.8
+
+//The directory containing a CMake configuration file for mongocxx.
+mongocxx_DIR:PATH=/usr/local/lib/cmake/mongocxx-4.6.2
 
 //Path to a library.
 pkgcfg_lib__OPENSSL_crypto:FILEPATH=/usr/lib/libcrypto.so
@@ -341,6 +375,8 @@ pkgcfg_lib__OPENSSL_ssl:FILEPATH=/usr/lib/libssl.so
 # INTERNAL cache entries
 ########################
 
+//STRINGS property for variable: BSON_DEFAULT_IMPORTED_LIBRARY_TYPE
+BSON_DEFAULT_IMPORTED_LIBRARY_TYPE-STRINGS:INTERNAL=SHARED;STATIC
 //ADVANCED property for variable: C-ARES_INCLUDE_DIRS
 C-ARES_INCLUDE_DIRS-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: C-ARES_LIBRARIES
@@ -505,6 +541,8 @@ FIND_PACKAGE_MESSAGE_DETAILS_MySQL:INTERNAL=[/usr/lib/libmysqlclient_r.so][/usr/
 FIND_PACKAGE_MESSAGE_DETAILS_OpenSSL:INTERNAL=[/usr/lib/libcrypto.so][/usr/include][ ][v4.1.1()]
 //Details about finding PostgreSQL
 FIND_PACKAGE_MESSAGE_DETAILS_PostgreSQL:INTERNAL=[/usr/lib/libpq.so][/usr/include][ ][v18.7()]
+//Details about finding SASL2
+FIND_PACKAGE_MESSAGE_DETAILS_SASL2:INTERNAL=[2.1.28][/usr/include][/usr/lib/libsasl2.so][v2.1.28(2.0)]
 //Details about finding SQLite3
 FIND_PACKAGE_MESSAGE_DETAILS_SQLite3:INTERNAL=[/usr/lib/libsqlite3.so][/usr/include][v()]
 //Details about finding Threads
@@ -521,6 +559,8 @@ FIND_PACKAGE_MESSAGE_DETAILS_pg:INTERNAL=[/usr/lib/libpq.so][/usr/include][v()]
 JSONCPP_INCLUDE_DIRS-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: JSONCPP_LIBRARIES
 JSONCPP_LIBRARIES-ADVANCED:INTERNAL=1
+//STRINGS property for variable: MONGOC_DEFAULT_IMPORTED_LIBRARY_TYPE
+MONGOC_DEFAULT_IMPORTED_LIBRARY_TYPE-STRINGS:INTERNAL=SHARED;STATIC
 //ADVANCED property for variable: MYSQL_INCLUDE_DIRS
 MYSQL_INCLUDE_DIRS-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: MYSQL_LIBRARIES

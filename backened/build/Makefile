@@ -209,6 +209,30 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+services/NodeService.o: services/NodeService.cpp.o
+.PHONY : services/NodeService.o
+
+# target to build an object file
+services/NodeService.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/services/NodeService.cpp.o
+.PHONY : services/NodeService.cpp.o
+
+services/NodeService.i: services/NodeService.cpp.i
+.PHONY : services/NodeService.i
+
+# target to preprocess a source file
+services/NodeService.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/services/NodeService.cpp.i
+.PHONY : services/NodeService.cpp.i
+
+services/NodeService.s: services/NodeService.cpp.s
+.PHONY : services/NodeService.s
+
+# target to generate assembly for a file
+services/NodeService.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/services/NodeService.cpp.s
+.PHONY : services/NodeService.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -227,6 +251,9 @@ help:
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... services/NodeService.o"
+	@echo "... services/NodeService.i"
+	@echo "... services/NodeService.s"
 .PHONY : help
 
 
