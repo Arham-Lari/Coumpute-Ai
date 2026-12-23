@@ -130,6 +130,19 @@ educompute/fast:
 .PHONY : educompute/fast
 
 #=============================================================================
+# Target rules for targets named mongo_test
+
+# Build rule for target.
+mongo_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mongo_test
+.PHONY : mongo_test
+
+# fast build rule for target.
+mongo_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mongo_test.dir/build.make CMakeFiles/mongo_test.dir/build
+.PHONY : mongo_test/fast
+
+#=============================================================================
 # Convenience rules to build test dependencies.
 
 # Build the dependencies of a test.
@@ -184,6 +197,30 @@ controllers/NodeController.s: controllers/NodeController.cpp.s
 controllers/NodeController.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/educompute.dir/build.make CMakeFiles/educompute.dir/controllers/NodeController.cpp.s
 .PHONY : controllers/NodeController.cpp.s
+
+database/mongo_test.o: database/mongo_test.cpp.o
+.PHONY : database/mongo_test.o
+
+# target to build an object file
+database/mongo_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mongo_test.dir/build.make CMakeFiles/mongo_test.dir/database/mongo_test.cpp.o
+.PHONY : database/mongo_test.cpp.o
+
+database/mongo_test.i: database/mongo_test.cpp.i
+.PHONY : database/mongo_test.i
+
+# target to preprocess a source file
+database/mongo_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mongo_test.dir/build.make CMakeFiles/mongo_test.dir/database/mongo_test.cpp.i
+.PHONY : database/mongo_test.cpp.i
+
+database/mongo_test.s: database/mongo_test.cpp.s
+.PHONY : database/mongo_test.s
+
+# target to generate assembly for a file
+database/mongo_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mongo_test.dir/build.make CMakeFiles/mongo_test.dir/database/mongo_test.cpp.s
+.PHONY : database/mongo_test.cpp.s
 
 main.o: main.cpp.o
 .PHONY : main.o
@@ -242,12 +279,16 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... educompute"
+	@echo "... mongo_test"
 	@echo "... controllers/HealthController.o"
 	@echo "... controllers/HealthController.i"
 	@echo "... controllers/HealthController.s"
 	@echo "... controllers/NodeController.o"
 	@echo "... controllers/NodeController.i"
 	@echo "... controllers/NodeController.s"
+	@echo "... database/mongo_test.o"
+	@echo "... database/mongo_test.i"
+	@echo "... database/mongo_test.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

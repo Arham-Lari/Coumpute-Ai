@@ -1,4 +1,3 @@
-
 cmake_minimum_required(VERSION 3.20)
 
 project(ComputeAI LANGUAGES CXX)
@@ -6,24 +5,28 @@ project(ComputeAI LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 find_package(Drogon CONFIG REQUIRED)
-
-# Find MongoDB drivers
 find_package(bsoncxx CONFIG REQUIRED)
 find_package(mongocxx CONFIG REQUIRED)
 
+# Main server
 add_executable(educompute
     main.cpp
     controllers/HealthController.cpp
     controllers/NodeController.cpp
     services/NodeService.cpp
 )
-
-target_link_libraries(educompute
-    PRIVATE 
+target_link_libraries(educompute PRIVATE
     Drogon::Drogon
     mongo::mongocxx_shared
     mongo::bsoncxx_shared
 )
 
+# MongoDB connection test
+add_executable(mongo_test database/mongo_test.cpp)
+target_link_libraries(mongo_test PRIVATE
+    mongo::mongocxx_shared
+    mongo::bsoncxx_shared
+)

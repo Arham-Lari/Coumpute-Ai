@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/mongo_test.dir/link.d CMakeFiles/mongo_test.dir/database/mongo_test.cpp.o -o mongo_test  -Wl,-rpath,/usr/local/lib /usr/local/lib/libmongocxx1.so.4.6.2 /usr/local/lib/libbsoncxx1.so.4.6.2 -Wl,-rpath-link,/usr/local/lib
